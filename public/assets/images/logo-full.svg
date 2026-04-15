@@ -1,0 +1,29 @@
+<svg width="240" height="60" viewBox="0 0 240 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Icon Container -->
+  <rect x="5" y="5" width="50" height="50" rx="12" fill="url(#paint0_linear)" />
+  
+  <!-- Food Icon (Cloche/Plate Hybrid) -->
+  <path d="M30 15C20 15 15 22 15 28H45C45 22 40 15 30 15Z" fill="white" />
+  <rect x="15" y="30" width="30" height="4" rx="2" fill="white" />
+  
+  <!-- Energy Spark (PLN Identity) -->
+  <path d="M30 22L33 27H27L30 32" stroke="#78BE20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  
+  <!-- Text: FOOD COURT -->
+  <text x="65" y="28" fill="#004B99" font-family="Inter, sans-serif" font-size="18" font-weight="bold" letter-spacing="-0.02em">FOOD COURT</text>
+  
+  <!-- Text: PLN -->
+  <text x="65" y="52" fill="#78BE20" font-family="Inter, sans-serif" font-size="26" font-weight="900" letter-spacing="0.05em">PLN</text>
+  
+  <!-- Decorative Dots -->
+  <circle cx="215" cy="15" r="2" fill="#00A3E0" fill-opacity="0.3" />
+  <circle cx="225" cy="15" r="2" fill="#78BE20" fill-opacity="0.3" />
+  <circle cx="235" cy="15" r="2" fill="#00A3E0" fill-opacity="0.3" />
+
+  <defs>
+    <linearGradient id="paint0_linear" x1="5" y1="5" x2="55" y2="55" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00A3E0" />
+      <stop offset="1" stop-color="#0077B3" />
+    </linearGradient>
+  </defs>
+</svg>

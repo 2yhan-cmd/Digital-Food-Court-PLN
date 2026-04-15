@@ -1,0 +1,17 @@
+<svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="50" height="50" rx="12" fill="url(#paint0_linear)" />
+  
+  <!-- Food Icon (Simplified Cloche) -->
+  <path d="M25 18C18 18 15 23 15 27H35C35 23 32 18 25 18Z" fill="white" />
+  <rect x="15" y="29" width="20" height="3" rx="1.5" fill="white" />
+  
+  <!-- Mini Spark -->
+  <path d="M25 22L27 25H23L25 28" stroke="#78BE20" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+
+  <defs>
+    <linearGradient id="paint0_linear" x1="0" y1="0" x2="50" y2="50" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00A3E0" />
+      <stop offset="1" stop-color="#0077B3" />
+    </linearGradient>
+  </defs>
+</svg>
